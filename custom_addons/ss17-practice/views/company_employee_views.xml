@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <odoo>
 
-    <!-- TREE VIEW -->
+
     <record id="company_employee_tree_view" model="ir.ui.view">
         <field name="name">company.employee.tree</field>
         <field name="model">company.employee</field>
